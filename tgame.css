@@ -1,0 +1,127 @@
+body{
+    background-color: #FCF5EE;
+}
+#game{
+    height:85vh;
+    width:85vw;
+    border-style:solid;
+    border-color:white;
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows:repeat(3,1fr);
+    
+    margin:auto;
+    gap:10px;
+    margin-top:00px;
+    border-radius:10%;
+    color:#850E35;
+    
+}
+.hell{
+   
+    border-style:solid;
+    border-color:black;
+
+    border-style:solid;
+    border-radius:6%;
+    color:rgb(18, 16, 16);
+    font-size: 150px;
+    font-weight: 900;
+    align-content: center;
+    padding-left:160px;
+
+}
+#restart{
+    font-weight: 600;
+    margin-left: 700px;
+    height:50px;
+    
+}
+
+#winner{
+   
+    border-style:solid;
+    border-color:black;
+    border-radius:15%;
+    height:350px;
+    width:400px;
+    align-content: center;
+    display:none;
+}
+
+#msg{
+    height:100px;
+    width:200px;
+    display:none;
+    font-size:100px;
+    color:#850E35;
+    text-align: center;
+    margin-left:200px;
+}
+#one:active{
+    background-color:#EE6983;
+}
+
+#two:active{
+    background-color:#EE6983;
+}
+
+#three:active{
+    background-color:#EE6983;
+}
+
+#four:active{
+    background-color:#EE6983;
+}
+
+#five:active{
+    background-color:#EE6983;
+}
+
+#six:active{
+    background-color:#EE6983;
+}
+
+#seven:active{
+    background-color:#EE6983;
+}
+
+#eight:active{
+    background-color:#EE6983;
+}
+
+#nine:active{
+    background-color:#EE6983;
+}
+
+
+
+#one{
+    background-color: #FFC4C4;
+}
+
+#two{
+    background-color: #FFC4C4;
+}
+
+#three{
+    background-color: #FFC4C4;
+}
+#four{
+    background-color: #FFC4C4;
+}
+#five{
+    background-color: #FFC4C4;
+}
+#six{
+    background-color: #FFC4C4;
+}
+#seven{
+    background-color: #FFC4C4;
+}
+#eight{
+    background-color: #FFC4C4;
+}
+#nine{
+    background-color: #FFC4C4;
+}
